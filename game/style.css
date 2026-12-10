@@ -1,0 +1,43 @@
+/* style.css — layout for the Ninefold Pass: map left, honest panel right. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: #0c0a09; color: #e7e5e4;
+  font-family: Consolas, "DejaVu Sans Mono", monospace;
+}
+#layout { display: flex; gap: 10px; padding: 10px; width: 1280px; margin: 0 auto; }
+#stage { position: relative; flex: none; }
+#map { display: block; background: #0c0a09; border: 1px solid #44403c; }
+#panel {
+  flex: 1; min-width: 240px; border: 1px solid #44403c; padding: 10px 12px;
+  background: #141210; font-size: 13px; line-height: 1.45;
+}
+#panel h2 { font-size: 16px; margin: 0 0 8px; color: #fbbf24; letter-spacing: 1px; }
+#panel h3 { font-size: 11px; margin: 12px 0 4px; color: #a8a29e; letter-spacing: 1px; }
+.line { margin: 2px 0; }
+.strong { font-weight: bold; color: #fde68a; }
+.accent { color: #fbbf24; font-weight: bold; }
+.clue { color: #a5b4fc; font-style: italic; }
+.mono { white-space: nowrap; }
+.dim { color: #78716c; }
+.block div { margin: 1px 0; }
+.threat { color: #fca5a5; }
+.calm { color: #78716c; }
+.log { color: #d6d3d1; font-size: 12px; min-height: 90px; }
+.controls { margin-top: 12px; color: #a8a29e; font-size: 11px; }
+.credits { margin-top: 8px; color: #78716c; font-size: 11px; }
+#overlay {
+  position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
+  background: rgba(12, 10, 9, 0.88); z-index: 5;
+}
+.screen { max-width: 620px; padding: 24px 30px; text-align: center; }
+.screen h1 { color: #fbbf24; font-size: 30px; margin: 10px 0 4px; letter-spacing: 2px; }
+.screen .art { color: #a8a29e; font-size: 13px; line-height: 1.15; margin: 0; }
+.screen .tag { color: #fde68a; font-style: italic; }
+.screen .seedline { color: #fde68a; font-weight: bold; }
+.screen .clue { color: #a5b4fc; font-style: italic; }
+.screen .begin { color: #fbbf24; font-size: 16px; }
+.screen .credits { color: #78716c; font-size: 11px; margin-top: 14px; }
+.screen table { margin: 12px auto; border-collapse: collapse; text-align: left; font-size: 14px; }
+.screen td { padding: 3px 12px 3px 0; vertical-align: top; }
+.screen .report td:first-child { color: #a8a29e; }
+.screen .keys td:first-child { color: #fde68a; white-space: nowrap; }

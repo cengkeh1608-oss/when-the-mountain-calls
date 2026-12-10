@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="layout">
+  <div id="stage">
+    <canvas id="map" width="990" height="726"></canvas>
+    <div id="overlay"></div>
+  </div>
+  <aside id="panel">
+    <h2>WHEN THE MOUNTAIN CALLS</h2>
+    <div id="p-seed" class="line strong"></div>
+    <div id="p-region" class="line strong"></div>
+    <div id="p-quest" class="line"></div>
+    <div id="p-quest-status" class="line accent"></div>
+    <div id="p-clue" class="line clue"></div>
+    <div id="p-hp" class="line mono"></div>
+    <h3>GEAR — gates danger</h3>
+    <div id="p-gear" class="block"></div>
+    <h3>THREATS — telegraphed moves</h3>
+    <div id="p-threats" class="block"></div>
+    <h3>LOG</h3>
+    <div id="p-log" class="block log"></div>
+    <div id="p-turn" class="line dim"></div>
+    <div class="controls">
+      Arrows/WASD move · bump = attack · Space brace · E eat · T throw ration ·
+      Y shout · Enter ritual · . wait · H help
+    </div>
+    <div class="credits">ASCII art &amp; code: original work for this game. No external art assets.</div>
+  </aside>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
